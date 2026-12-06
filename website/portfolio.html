@@ -1,0 +1,761 @@
+<!-- wp:html -->
+<div id="bs-portfolio" class="alignfull">
+
+<section class="bs-hero bs-cover" aria-labelledby="bs-name">
+	<div class="bs-wrap">
+
+	<h1 id="bs-name">Bilel<br><span>Sid</span><span class="bs-cursor" aria-hidden="true">_</span></h1>
+	<p>Networking &amp; Security Student</p>
+
+	<a class="bs-jump" href="#bs-about">
+		About me <span aria-hidden="true">↓</span>
+	</a>
+	</div>
+</section>
+
+<section class="bs-section bs-about" id="bs-about" aria-labelledby="bs-headline">
+	<div class="bs-wrap">
+		<p class="bs-label">About me</p>
+	<h2 id="bs-headline">Networks, systems <span>&amp; security.</span></h2>
+		<div class="bs-intro">
+		
+		<p>Hi, I’m Bilel, a Networking and Security student preparing for a career in IT support
+		and infrastructure. I enjoy configuring networks, setting up systems and troubleshooting
+		problems. My goal is to help people work without technical interruptions while keeping their
+		IT environment reliable and secure.</p>
+
+		<p>I put what I learn into practice through school projects and my homelab,
+		where I work with Proxmox and Ubuntu Server. This website
+		is one of those projects—a place to share what I build, document what I learn 
+		and show my progress.</p>
+		</div>
+		<a class="bs-jump" href="#bs-projects">Explore my projects <span aria-hidden="true">↓</span></a>
+	</div>
+	</section>
+
+	<section class="bs-section" id="bs-skills" aria-labelledby="bs-skills-title">
+	<div class="bs-wrap">
+		<h2 id="bs-skills-title">Technical skills</h2>
+		<div class="bs-skills">
+		<article class="bs-card">
+			<h3><span aria-hidden="true">⇄</span>Networking</h3>
+			<ul class="bs-tags" role="list">
+			<li>Routing and Switching</li>
+			<li>VPN</li>
+			<li>Subnetting</li>
+			<li>TCP/IP</li>
+			<li>VLANs</li>
+			<li>OSPF</li>
+			<li>DHCP</li>
+			<li>DNS</li>
+			</ul>
+		</article>
+		<article class="bs-card">
+			<h3><span aria-hidden="true">&gt;_</span>Systems &amp; OS</h3>
+			<ul class="bs-tags" role="list">
+			<li>Ubuntu</li>
+			<li>Debian</li>
+			 <li>CentOS</li>
+			</ul>
+		</article>
+		<article class="bs-card">
+			<h3><span aria-hidden="true">{ }</span>Programming</h3>
+			<ul class="bs-tags" role="list">
+			<li>SQL</li>
+			<li>HTML</li>
+			<li>CSS</li>
+			<li>Python</li>
+			<li>Java</li>
+			</ul>
+		</article>
+		<article class="bs-card">
+		 <h3>
+	<span aria-hidden="true">
+	<svg width="19" height="19" viewBox="0 0 24 24"
+		 fill="none" stroke="currentColor" stroke-width="1.6"
+		 stroke-linecap="round" stroke-linejoin="round"
+		 style="vertical-align: -0.12em">
+		<path d="M21.5 6.5a6 6 0 0 1-7.8 7.4l-7.4 7.4a2.5 2.5 0 0 1-3.6-3.6l7.4-7.4a6 6 0 0 1 7.4-7.8l-4 4 4 4z"/>
+	</svg>
+	</span>Tools
+</h3>
+			
+			<ul class="bs-tags" role="list">
+			<li>Cisco Packet Tracer</li>
+			<li>VS Code</li>
+			<li>VMware</li>
+			<li>Proxmox</li>
+			</ul>
+		</article>
+		<article class="bs-card" hidden>
+			<h3><span aria-hidden="true">☁︎</span>Cloud</h3>
+			
+			<ul class="bs-tags" role="list">
+			<li>[Cloud platform]</li>
+			<li>[Service]</li>
+			</ul>
+		</article>
+		</div>
+	</div>
+	</section>
+
+	<section class="bs-section bs-tint" id="bs-projects" aria-labelledby="bs-projects-title">
+	<div class="bs-wrap">
+		<h2 id="bs-projects-title">Featured projects</h2>
+		<div class="bs-projects">
+		<article class="bs-project">
+			<h3>Proxmox Homelab</h3>
+			<div class="bs-description">
+			<p class="bs-status bs-completed">Completed</p>
+			<p>A proxmox homelab build on a tiny pc managed from home or remotely through 
+			the web interface. An Ubuntu Server VM runs Tailscale as a subnet router 
+			and NGINX as a reverse proxy. A custom subdomain provides HTTPS access to the Proxmox 
+			dashboard without having to enter its port number. Remote devices connect through Tailscale. No router port forwarding was configured. Hosting a WordPress website on a separate Ubuntu Server VM will be a separate project.</p>
+			<ul class="bs-tags" role="list">
+				 <li>Proxmox VE</li>
+				<li>Ubuntu Server</li>
+				<li>Tailscale</li>
+				<li>NGINX</li>
+				<li>DNS</li>
+				<li>HTTPS</li>
+			</ul>
+			<a href="https://github.com/SidBilel2525/Proxmox-Homelab">View project <span aria-hidden="true">↗</span></a>
+			</div>
+		</article>
+		<article class="bs-project">
+			<h3>Self-Hosted WordPress Portfolio</h3>
+			<div class="bs-description">
+			<p class="bs-status bs-completed">Completed</p>
+			<p>This project involves hosting my WordPress portfolio on a personal server running Proxmox VE.
+			I deployed an Ubuntu Server virtual machine and configured the components needed to run the website:
+			Apache2 to serve web requests, PHP to execute WordPress, and MariaDB to store its content and settings.
+			The website runs on my own hardware. I manage the operating system, web server configuration, 
+			database and supporting services. The site is publicly accessible
+			through Cloudflare Tunnel, without configuring router port forwarding.</p>
+			<ul class="bs-tags" role="list">
+				<li>Proxmox VE</li>
+				<li>Ubuntu Server</li>
+				<li>WordPress</li>
+				<li>Apache2</li>
+				<li>PHP</li>
+				<li>MariaDB</li>
+				<li>Cloudflare Tunnel</li>
+				<li>SSH</li>
+			</ul>
+			<a href="https://github.com/SidBilel2525/Self-Hosted-WordPress-Portfolio-Proxmox-Apache-MariaDB">View project <span aria-hidden="true">↗</span></a>
+			</div>
+		</article>
+		<article class="bs-project">
+  <h3>Homelab Monitoring with Docker &amp; Uptime Kuma</h3>
+
+  <div class="bs-description">
+    <p class="bs-status bs-ongoing">Ongoing — Planning phase</p>
+
+    <p>
+      A monitoring project for my self-hosted infrastructure,
+      currently in the planning phase. I will deploy Uptime Kuma
+      using Docker Compose inside a dedicated Ubuntu Server VM
+      on Proxmox. It will monitor my WordPress website and
+      selected homelab services, with notifications for outages
+      and recovery. The project will also cover persistent
+      storage, automatic startup, backup and restoration,
+      and documented failure tests.
+    </p>
+
+    <ul class="bs-tags" role="list">
+      <li>Docker</li>
+      <li>Docker Compose</li>
+      <li>Uptime Kuma</li>
+      <li>Ubuntu Server</li>
+      <li>Proxmox VE</li>
+    </ul>
+
+    <a data-href="PROJECT_3_GITHUB_URL">
+      View project <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+</article>
+		</div>
+	</div>
+	</section>
+
+	<section class="bs-section" id="bs-education" aria-labelledby="bs-education-title">
+	<div class="bs-wrap">
+		<h2 id="bs-education-title">Education &amp; credentials</h2>
+		<div class="bs-timeline">
+		
+		<article>
+			<p class="bs-label">Currently studying</p>
+			<h3>Ahuntsic College</h3>
+			<p>Computer Science: Network and Security</p>
+			<p>Graduating Summer 2027</p>
+		</article>
+		<article>
+			<p class="bs-label">Planned</p>
+			<h3>ÉTS</h3>
+			<p>Bachelor's degree in Information Technology Engineering</p>
+			<p>Starting in Autumn 2027</p>
+		</article>
+		</div>
+	</div>
+	</section>
+<section class="bs-section" id="bs-certifications" aria-labelledby="bs-certifications-title">
+	<div class="bs-wrap">
+		<h2 id="bs-certifications-title">Certifications</h2>
+
+		<div class="bs-skills">
+			<article class="bs-card">
+				<p class="bs-status bs-ongoing">Ongoing</p>
+				<h3>Cisco CCNA</h3>
+				<p>
+					Preparing for the CCNA certification through
+					networking studies and practical Cisco Packet Tracer labs.
+				</p>
+			</article>
+
+			<article class="bs-card">
+				<p class="bs-status">Planned</p>
+				<h3>CompTIA</h3>
+				<p>
+					I plan to pursue a CompTIA certification.
+					The specific certification will be added once selected.
+				</p>
+			</article>
+		</div>
+	</div>
+</section>
+	<footer class="bs-contact" id="bs-connect">
+	<div class="bs-wrap">
+		</div><!-- End of the Let's connect introduction -->
+
+<div class="bs-bottom">
+	<a class="bs-brand" href="#bs-portfolio">Bilel Sid</a>
+
+	<nav class="bs-column" aria-labelledby="bs-nav-title">
+	<h3 id="bs-nav-title">Navigate</h3>
+	<a href="#bs-about">About</a>
+	<a href="#bs-skills">Skills</a>
+	<a href="#bs-projects">Projects</a>
+	<a href="#bs-education">Education</a>
+	</nav>
+
+	<div class="bs-column">
+	<h3>Connect</h3>
+		
+		<div class="bs-links">
+		<a href="mailto:bilelssid@gmail.com">Email me</a>
+		<a href="https://www.linkedin.com/in/bilel-sid-79a003239/">LinkedIn</a>
+		<a href="https://github.com/SidBilel2525">GitHub</a>
+		</div>
+		<a class="bs-back" href="#bs-portfolio">Back to top <span aria-hidden="true">↑</span></a>
+	</div>
+	</footer>
+</div>
+
+<style>
+#bs-portfolio {
+	--accent: #007426;
+	--ink: #1c1b20;
+	--muted: #5c5a61;
+	--border: #e4e0dc;
+	--paper: #faf8f5;
+	--tag: #e6ffed;
+	--mono: "Cascadia Code", Consolas, monospace;
+	background: white;
+	color: var(--ink);
+	font: 400 1.0625rem/1.65 "Manrope", "Segoe UI", Arial, sans-serif;
+	letter-spacing: normal;
+	text-align: left;
+	overflow-wrap: anywhere;
+	width: 100%;
+	max-width: none;
+	margin: 0;
+}
+
+
+body.page:has(#bs-portfolio) .wp-site-blocks > .wp-block-template-part,
+body.page:has(#bs-portfolio) main .wp-block-post-title {
+	display: none;
+}
+body.page :is(.wp-site-blocks, main, .wp-block-group, .wp-block-post-content, .wp-block-html):has(#bs-portfolio) {
+	padding: 0 !important;
+	margin: 0 !important;
+	max-width: none !important;
+}
+
+/* Typography and spacing */
+#bs-portfolio * { box-sizing: border-box; }
+#bs-portfolio [id] { scroll-margin-top: 3rem; }
+#bs-portfolio :is(h1, h2, h3, p, ul) { margin: 0; }
+#bs-portfolio :is(h1, h2, h3) {
+	font-family: inherit;
+	color: inherit;
+	font-weight: 750;
+	text-wrap: balance;
+	line-height: 1.08;
+	letter-spacing: -.05em;
+}
+#bs-portfolio h1 { font-size: clamp(2.5rem, 7.3vw, 6.7rem); }
+#bs-portfolio h2 { font-size: clamp(2.1rem, 4.6vw, 4.1rem); }
+#bs-portfolio h3 { font-size: 1.3rem; letter-spacing: -.03em; }
+#bs-portfolio p { color: var(--muted); }
+#bs-portfolio strong { color: var(--ink); }
+#bs-portfolio a { color: inherit; font-weight: 600; text-decoration: none; }
+#bs-portfolio a[href]:hover { text-decoration: underline; text-underline-offset: .22em; }
+#bs-portfolio a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+#bs-portfolio .bs-wrap { width: min(90%, 68rem); margin-inline: auto; }
+#bs-portfolio .bs-label {
+	font: 600 .8rem/1.5 var(--mono);
+	letter-spacing: .1em;
+	color: var(--accent);
+	text-transform: uppercase;
+}
+#bs-portfolio .bs-section { padding-block: clamp(3.5rem, 7vw, 6rem); }
+#bs-portfolio .bs-section h2 { margin-bottom: clamp(1.75rem, 3vw, 3rem); }
+#bs-portfolio .bs-tint { background: var(--paper); }
+
+/* Header and three connected nodes */
+#bs-portfolio .bs-bar { border-bottom: 1px solid var(--border); }
+#bs-portfolio :is(.bs-menu, nav, .bs-brand, .bs-button, .bs-jump) {
+	display: flex;
+	align-items: center;
+	gap: .75rem;
+}
+#bs-portfolio .bs-menu {
+	justify-content: space-between;
+	flex-wrap: wrap;
+	padding-block: 1.15rem;
+	font-size: .95rem;
+}
+#bs-portfolio .bs-brand { font-size: 1.28rem; font-weight: 750; letter-spacing: -.04em; }
+#bs-portfolio .bs-symbol {
+	position: relative;
+	width: 9px;
+	height: 9px;
+	flex: none;
+	margin-right: 18px;
+	border-radius: 50%;
+	background: var(--accent);
+	box-shadow: 18px -10px var(--accent), 18px 10px var(--accent);
+}
+#bs-portfolio .bs-symbol::before,
+#bs-portfolio .bs-symbol::after {
+	content: "";
+	position: absolute;
+	width: 21px;
+	height: 3px;
+	top: 3px;
+	left: 4px;
+	background: inherit;
+	transform-origin: left center;
+	transform: rotate(-29deg);
+}
+#bs-portfolio .bs-symbol::after { transform: rotate(29deg); }
+#bs-portfolio nav { display: grid; grid-template-columns: repeat(4, auto); gap: 2rem; }
+#bs-portfolio .bs-button {
+	padding: .65rem 1.2rem;
+	border-radius: 3rem;
+	color: white;
+	background: var(--ink);
+}
+#bs-portfolio .bs-button:hover { background: var(--accent); }
+
+/* About */
+#bs-portfolio .bs-hero {
+	position: relative;
+	isolation: isolate;
+	overflow: hidden;
+	padding-block: clamp(4.5rem, 8vw, 8rem);
+	text-align: center;
+	background: linear-gradient(white, var(--paper));
+	border-bottom: 1px solid var(--border);
+}
+#bs-portfolio .bs-hero::before,
+#bs-portfolio .bs-hero::after {
+	content: "";
+	position: absolute;
+	z-index: -1;
+	inset: 0 auto 0 0;
+	width: 24%;
+	opacity: .4;
+	background: repeating-radial-gradient(ellipse 110% 100% at -38% 76%,
+	transparent 0 9px, var(--accent) 10px, transparent 11px);
+	-webkit-mask-image: radial-gradient(ellipse 85% 70% at left 70%, black, transparent);
+	mask-image: radial-gradient(ellipse 85% 70% at left 70%, black, transparent);
+}
+#bs-portfolio .bs-hero::after { inset: 0 0 0 auto; transform: rotate(180deg); }
+#bs-portfolio .bs-hero h1 { margin: 1.3rem auto 2rem; max-width: 19ch; }
+#bs-portfolio .bs-hero h1 span { display: block; color: var(--accent); }
+#bs-portfolio .bs-intro {
+	max-width: 64ch;
+	margin-inline: auto;
+	font-size: clamp(1.1rem, 1.55vw, 1.35rem);
+	text-wrap: pretty;
+}
+#bs-portfolio .bs-intro p + p { margin-top: 1rem; }
+#bs-portfolio .bs-jump {
+	width: fit-content;
+	margin: 2rem auto 0;
+	padding-bottom: .25rem;
+	border-bottom: 2px solid var(--accent);
+}
+#bs-portfolio .bs-jump span { color: var(--accent); }
+
+/* Skills */
+#bs-portfolio .bs-skills {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	gap: 1rem;
+}
+#bs-portfolio :is(.bs-card, .bs-project) {
+	border: 1px solid var(--border);
+	border-radius: 1.15rem;
+	background: white;
+}
+#bs-portfolio .bs-card { grid-column: span 3; padding: clamp(1.3rem, 2.6vw, 2rem); }
+#bs-portfolio .bs-card:nth-child(-n+2) { grid-column: span 3; }
+#bs-portfolio .bs-card h3 span {
+	display: inline-block;
+	color: var(--accent);
+	margin-right: .7rem;
+	font-family: var(--mono);
+}
+#bs-portfolio .bs-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .5rem;
+	padding: 0;
+	margin-top: 1.3rem;
+	list-style: none;
+}
+#bs-portfolio .bs-tags li {
+	max-width: 100%;
+	background: var(--tag);
+	color: #005c20;
+	border-radius: 2rem;
+	padding: .35rem .8rem;
+	font: 500 .84rem/1.5 var(--mono);
+}
+
+/* Projects */
+#bs-portfolio .bs-projects,
+#bs-portfolio .bs-timeline {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.25rem;
+}
+#bs-portfolio .bs-project { overflow: hidden; display: flex; flex-direction: column; }
+#bs-portfolio .bs-project h3 {
+	display: flex;
+	align-items: center;
+	min-height: 7.5rem;
+	padding: 1.8rem 18% 1.8rem clamp(1.4rem, 3vw, 2.5rem);
+	font-size: clamp(1.45rem, 2.45vw, 2rem);
+	line-height: 1.18;
+	color: white;
+	--panel: var(--ink);
+	background: linear-gradient(90deg, var(--panel) 65%, transparent),
+	repeating-radial-gradient(circle at right bottom, transparent 0 11px,
+		#ffffff55 12px, transparent 13px), var(--panel);
+}
+#bs-portfolio .bs-project:nth-child(even) h3 { --panel: var(--accent); }
+#bs-portfolio .bs-description {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	padding: clamp(1.4rem, 3vw, 2.5rem);
+}
+#bs-portfolio .bs-description a { padding-top: 2rem; margin-top: auto; }
+#bs-portfolio .bs-description a:not([href]) { display: none; }
+#bs-portfolio .bs-description a span { color: var(--accent); }
+
+/* Education */
+#bs-portfolio .bs-timeline { gap: 0; }
+#bs-portfolio .bs-timeline article {
+	position: relative;
+	border-top: 1px solid var(--border);
+	padding: 2rem 1.5rem 0 0;
+}
+#bs-portfolio .bs-timeline article::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: -8px;
+	width: 12px;
+	height: 12px;
+	background: var(--accent);
+	border: 2px solid var(--accent);
+	border-radius: 50%;
+}
+#bs-portfolio .bs-timeline article + article::before { background: white; }
+#bs-portfolio .bs-timeline h3 { margin-block: .75rem; font-size: clamp(1.5rem, 3vw, 2rem); }
+
+/* Contact */
+#bs-portfolio .bs-contact {
+	padding-block: 5rem 3rem;
+	text-align: center;
+	color: white;
+	background: var(--ink);
+}
+#bs-portfolio .bs-contact p { margin: 1rem auto; max-width: 52ch; color: #dbd8dd; }
+#bs-portfolio .bs-links {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: .75rem;
+	margin: 2rem 0 3rem;
+}
+#bs-portfolio .bs-links a {
+	border: 1px solid #8c8a92;
+	border-radius: 3rem;
+	max-width: 100%;
+	padding: .7rem 1.65rem;
+}
+#bs-portfolio .bs-links a:not([href]) { border-style: dashed; color: #d1cfd6; }
+#bs-portfolio .bs-links a[href]::after { content: " ↗"; }
+#bs-portfolio .bs-links a[href]:hover { background: white; color: var(--ink); }
+#bs-portfolio .bs-back { font-size: .9rem; }
+
+/* Tablet and phone */
+@media (max-width: 54rem) {
+	#bs-portfolio nav {
+	order: 3;
+	width: 100%;
+	justify-content: space-between;
+	gap: .55rem;
+	font-size: .875rem;
+	}
+	#bs-portfolio .bs-card { grid-column: span 3; }
+	#bs-portfolio .bs-card:last-child { grid-column: 1 / -1; }
+	#bs-portfolio .bs-hero::before,
+	#bs-portfolio .bs-hero::after { width: 12%; opacity: .22; }
+}
+@media (max-width: 42rem) {
+	#bs-portfolio .bs-button { padding: .5rem .85rem; font-size: .9rem; }
+	#bs-portfolio .bs-skills { display: flex; flex-direction: column; }
+	#bs-portfolio :is(.bs-projects, .bs-timeline) { grid-template-columns: minmax(0, 1fr); }
+	#bs-portfolio .bs-timeline { margin-left: .5rem; }
+	#bs-portfolio .bs-timeline article {
+	border-top: none;
+	border-left: 1px solid var(--border);
+	padding: 0 0 2rem 1.6rem;
+	}
+	#bs-portfolio .bs-timeline article::before { left: -8px; top: 2px; }
+	#bs-portfolio .bs-links { flex-direction: column; }
+}
+@media (max-width: 19rem) {
+	#bs-portfolio nav { grid-template-columns: repeat(2, auto); }
+}
+/* Smooth scrolling */
+@media (prefers-reduced-motion: no-preference) {
+	html:has(#bs-portfolio) {
+	scroll-behavior: smooth;
+	}
+}
+
+/* White footer beneath the dark Let's connect section */
+#bs-portfolio .bs-contact {
+	padding-bottom: 0;
+}
+
+#bs-portfolio .bs-bottom {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 2rem;
+	margin-top: 4rem;
+	padding: 3rem max(5%, calc(50% - 34rem));
+	background: white;
+	color: var(--ink);
+	text-align: left;
+}
+
+/* Name and logo above the two lists */
+#bs-portfolio .bs-bottom .bs-brand {
+	grid-column: 1 / -1;
+	justify-self: start;
+}
+
+/* Stack the links vertically */
+#bs-portfolio .bs-column {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	justify-content: flex-start;
+	order: 0;
+	gap: .6rem;
+	font-size: 1rem;
+}
+
+#bs-portfolio .bs-column h3 {
+	font-size: 1.1rem;
+	margin-bottom: .5rem;
+}
+
+#bs-portfolio .bs-column a {
+	color: var(--muted);
+	font-weight: 400;
+}
+
+#bs-portfolio .bs-column a[href]:hover {
+	color: var(--accent);
+}
+
+/* Back to top below a divider */
+#bs-portfolio .bs-back {
+	grid-column: 1 / -1;
+	border-top: 1px solid var(--border);
+	padding-top: 1.25rem;
+	text-align: right;
+}
+
+/* Stack Navigate and Connect on small phones */
+@media (max-width: 30rem) {
+	#bs-portfolio .bs-bottom {
+	grid-template-columns: 1fr;
+	}
+}
+/* Full-screen title */
+#bs-portfolio .bs-cover {
+	--accent: #00ff41;
+	background: #0d1116;
+	color: #f7f8fa;
+	border: 0;
+	min-height: 100vh;
+	min-height: 100svh;
+	display: grid;
+	place-items: center;
+	padding-block: 4rem;
+}
+
+/* Make your existing waves more visible against charcoal */
+#bs-portfolio .bs-cover::before,
+#bs-portfolio .bs-cover::after {
+	opacity: .65;
+}
+
+/* Three connected dots above your name */
+#bs-portfolio .bs-mark {
+	display: inline-flex;
+	transform: scale(1.8);
+}
+
+/* Name and tagline */
+#bs-portfolio .bs-cover h1 {
+	margin: 2.5rem auto 1rem;
+	font-size: clamp(3.5rem, 10vw, 9rem);
+}
+
+#bs-portfolio .bs-cover h1 span {
+	display: inline;
+}
+
+#bs-portfolio .bs-cover p {
+	color: #c6cbd3;
+	font-size: clamp(1.1rem, 2vw, 1.5rem);
+}
+
+/* Light About Me section below the title screen */
+#bs-portfolio .bs-about {
+	background: var(--paper);
+	text-align: center;
+	scroll-margin-top: var(--wp-admin--admin-bar--height, 0px);
+}
+
+#bs-portfolio .bs-about h2 {
+	margin: 1rem auto 2rem;
+}
+
+#bs-portfolio .bs-about h2 span {
+	display: block;
+	color: var(--accent);
+}
+/* Align the title screen with the left edge of the Skills section */
+#bs-portfolio .bs-cover {
+	text-align: left;
+}
+#bs-portfolio .bs-cover > .bs-wrap {
+	width: 96%;
+}
+/* Remove the space above your name and align it with the tagline */
+#bs-portfolio .bs-cover h1 {
+	margin: 0 0 1rem;
+}
+
+#bs-portfolio .bs-cover .bs-jump {
+	position: absolute;
+	bottom: 3rem;
+	left: 50%;
+	transform: translateX(-50%);
+	margin: 0;
+}
+
+/* Remove the left wave */
+#bs-portfolio .bs-cover::before {
+	content: none;
+}
+
+/* Give the right wave more room on larger screens */
+@media (min-width: 55rem) {
+	#bs-portfolio .bs-cover::after {
+	width: 60%;
+	}
+}
+#bs-portfolio .bs-cover h1 .bs-cursor {
+	display: inline-block;
+	animation: bs-blink 1s step-end infinite;
+}
+
+@keyframes bs-blink {
+	0%, 100% { opacity: 1; }
+	50% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	#bs-portfolio .bs-cover h1 .bs-cursor {
+	animation: none;
+	}
+}
+#bs-portfolio .bs-status {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: .35rem .8rem;
+  border: 1px solid;
+  border-radius: 2rem;
+  font: 600 .8rem/1.5 var(--mono);
+}
+
+#bs-portfolio .bs-status.bs-completed {
+  color: #006b25;
+  background: #e6ffed;
+  border-color: #b4e5c3;
+}
+
+#bs-portfolio .bs-status.bs-ongoing {
+  color: #805300;
+  background: #fff4d6;
+  border-color: #ecd08b;
+}
+#bs-portfolio .bs-project {
+  height: auto;
+  max-height: none;
+  min-width: 0;
+}
+
+#bs-portfolio .bs-project h3 {
+  flex-shrink: 0;
+  height: auto;
+  min-height: 11rem;
+  padding: 2rem;
+  overflow-wrap: anywhere;
+}
+
+#bs-portfolio .bs-description {
+  height: auto;
+  max-height: none;
+}
+#bs-portfolio #bs-certifications h3 {
+	margin-bottom: .85rem;a
+}
+</style>
+<!-- /wp:html -->
