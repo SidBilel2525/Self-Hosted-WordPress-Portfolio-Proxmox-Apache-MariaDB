@@ -1,7 +1,7 @@
 # Self-Hosted-WordPress-Portfolio-Proxmox-Apache-MariaDB
 ### Proxmox, Apache & MariaDB
 
-[Version française](README.fr.md)
+🌐 **Language:** English | [Français](README.fr.md)
 
 ## Overview
 
