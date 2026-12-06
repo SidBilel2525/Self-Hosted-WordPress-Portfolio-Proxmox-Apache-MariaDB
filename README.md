@@ -116,8 +116,3 @@ Passwords, private keys, database credentials and Cloudflare tokens are excluded
 - Add monitoring with Uptime Kuma.
 - Implement and test a backup and restoration procedure.
 - Continue improving the portfolio’s content and accessibility.
-
-## Author
-
-**Bilel Sid**  
-Networking and Security student
