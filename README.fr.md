@@ -10,7 +10,7 @@ J’ai mis en place une machine virtuelle Ubuntu Server et configuré les compos
 
 Le site fonctionne sur mon propre matériel. J’assure l’administration du système, la configuration du serveur Web, la gestion de la base de données et la maintenance des services.
 
-Le site est accessible publiquement à l’adresse **https://billssid.com** grâce à Cloudflare Tunnel, sans redirection de ports sur mon routeur.
+Le site est accessible publiquement à l’adresse **https://bilelssid.com** grâce à Cloudflare Tunnel, sans redirection de ports sur mon routeur.
 
 ## Objectifs
 
@@ -116,7 +116,3 @@ Les mots de passe, les clés privées, les identifiants de base de données et l
 - Mettre en place et tester une procédure de sauvegarde et de restauration.
 - Améliorer progressivement le contenu et l’accessibilité du portfolio.
 
-## Auteur
-
-**Bilel Sid**  
-Étudiant en réseautique et sécurité
