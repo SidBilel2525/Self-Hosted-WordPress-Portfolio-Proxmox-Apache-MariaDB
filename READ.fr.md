@@ -1,8 +1,7 @@
 # Portfolio WordPress auto-hébergé
 ### Proxmox, Apache et MariaDB
 
-[English version](README.md)
-
+🌐 **Language:** English | [Français](README.md)
 ## Présentation
 
 Ce projet consiste à héberger mon propre portfolio WordPress sur un serveur personnel utilisant Proxmox VE.
