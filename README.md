@@ -11,7 +11,7 @@ I deployed an Ubuntu Server virtual machine and configured the components needed
 
 The website runs on my own hardware. I manage the operating system, web server configuration, database and supporting services.
 
-The site is publicly accessible at **https://billssid.com** through Cloudflare Tunnel, without configuring router port forwarding.
+The site is publicly accessible at **https://bilelssid.com** through Cloudflare Tunnel, without configuring router port forwarding.
 
 ## Objectives
 
