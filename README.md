@@ -1,4 +1,5 @@
 # Self-Hosted-WordPress-Portfolio-Proxmox-Apache-MariaDB
+
 ### Proxmox, Apache & MariaDB
 
 🌐 **Language:** English | [Français](README.fr.md)
@@ -41,7 +42,7 @@ The site is publicly accessible at **https://bilelssid.com** through Cloudflare 
 
 ## How the hosting works
 
-Visitors access billssid.com through Cloudflare. The tunnel establishes an outbound connection from my server and forwards web requests to Apache2 inside the VM.
+Visitors access **bilelssid.com** through Cloudflare. The tunnel establishes an outbound connection from my server and forwards web requests to Apache2 inside the VM.
 
 Apache2 receives the requests. PHP executes WordPress, which queries MariaDB to retrieve pages, posts and website settings.
 
@@ -96,6 +97,16 @@ Deployment checks cover:
 I use SSH to administer Ubuntu and systemd to check service status.
 
 Apache access and error logs help identify loading problems, incorrect paths and server errors.
+
+### HTTPS redirect loop
+
+After publishing the website through Cloudflare Tunnel, the WordPress administration page entered a redirect loop.
+
+Visitors connected to Cloudflare using HTTPS, but the tunnel forwarded requests to Apache over HTTP. WordPress did not recognize the original HTTPS connection and repeatedly redirected the browser.
+
+I updated `wp-config.php` to recognize the `X-Forwarded-Proto` header. This allowed WordPress to identify HTTPS requests correctly and resolved the issue.
+
+**Reference:** [WordPress documentation for is_ssl()](https://developer.wordpress.org/reference/functions/is_ssl/)
 
 Maintenance also includes updates to Ubuntu, WordPress, themes and plugins.
 
